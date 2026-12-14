@@ -1,0 +1,29 @@
+body{
+    font-family: sans-serif;
+}
+
+.topnav{
+    width: 100;
+    background-color: maroon;
+    font-family: sans-serif;
+}
+
+.topnav a{
+    display: inline-block;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.topnav a:hover{
+    background-color: #111111;
+}
+
+.current{
+    background-color: #ffb94a
+}
+
+img{
+    width: 33%;
+}
